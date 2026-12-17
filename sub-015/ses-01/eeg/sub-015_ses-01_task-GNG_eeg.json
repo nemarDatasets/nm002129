@@ -1,0 +1,10 @@
+{
+  "TaskName": "GNG",
+  "SamplingFrequency": 1024.0,
+  "EEGChannelCount": 63,
+  "RecordingDuration": 1086.0,
+  "RecordingType": "continuous",
+  "PowerLineFrequency": 50,
+  "EEGReference": "unknown",
+  "SoftwareFilters": "n/a"
+}

@@ -1,0 +1,10 @@
+{
+  "TaskName": "RVIP",
+  "SamplingFrequency": 1024.0,
+  "EEGChannelCount": 63,
+  "RecordingDuration": 1732.0,
+  "RecordingType": "continuous",
+  "PowerLineFrequency": 50,
+  "EEGReference": "unknown",
+  "SoftwareFilters": "n/a"
+}

@@ -1,0 +1,23 @@
+{
+  "Name": "Neural correlates of expectations-induced effects of caffeine intake on executive functions",
+  "BIDSVersion": "1.8.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Wicht, Corentin Aur\u00e8le",
+    "De Pretto, Michael",
+    "Mouthon, Michael",
+    "Spierer, Lucas"
+  ],
+  "SourceDatasets": [
+    {
+      "DOI": "10.5281/zenodo.4500849",
+      "URL": "https://zenodo.org/records/4500849",
+      "Version": "1"
+    }
+  ],
+  "EthicsApprovals": [
+    "Commission cantonale d'\u00e9thique de la recherche sur l'\u00eatre humain (CER-VD), protocol #2019e02075"
+  ],
+  "Version": "1.0.0"
+}

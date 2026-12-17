@@ -1,0 +1,15 @@
+# Neural correlates of expectations-induced effects of caffeine intake on executive functions
+
+## Overview
+This BIDS dataset contains EEG recordings from 48 participants (288 recordings, 117.05 hours total) performing Go/No-Go (`GNG`) and Rapid Visual Information Processing (`RVIP`) tasks across 3 sessions.
+
+## Source & License
+- **Source**: Zenodo record [10.5281/zenodo.4500849](https://zenodo.org/records/4500849) (concept DOI `10.5281/zenodo.4500848`)
+- **Authors**: Corentin Aurèle Wicht, Michael De Pretto, Michael Mouthon, Lucas Spierer
+- **License**: CC-BY-4.0
+
+## Ethics
+Approved by the Commission cantonale d'éthique de la recherche sur l'être humain (CER-VD), protocol #2019e02075.
+
+## Notes
+- `LaboratoryLog.xlsx` from the upstream archive was excluded from the BIDS root directory.
