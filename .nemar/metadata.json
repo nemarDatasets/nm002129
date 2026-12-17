@@ -1,0 +1,105 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Wicht, Corentin Aurèle": {
+      "orcid": "0000-0003-0789-277X",
+      "affiliations": [
+        {
+          "name": "University of Fribourg"
+        }
+      ]
+    },
+    "De Pretto, Michael": {
+      "orcid": "0000-0003-4176-4798",
+      "affiliations": [
+        {
+          "name": "University of Fribourg"
+        }
+      ]
+    },
+    "Mouthon, Michael": {
+      "orcid": "0000-0002-2557-4102",
+      "affiliations": [
+        {
+          "name": "University of Fribourg"
+        }
+      ]
+    },
+    "Spierer, Lucas": {
+      "orcid": "0000-0003-3558-4408",
+      "affiliations": [
+        {
+          "name": "University of Fribourg"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.4500849",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm002129",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm002129",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.5281/zenodo.4500848",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    }
+  ],
+  "title": "Neural correlates of expectations-induced effects of caffeine intake on executive functions",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "206 GB (290 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".mat",
+    ".md",
+    ".set",
+    ".tsv"
+  ],
+  "description": "This dataset contains EEG recordings from 48 participants performing a Go/No-Go task and a Rapid Visual Information Processing task across three sessions. It was collected to investigate the neural correlates of expectation-induced effects of caffeine intake on executive functions. The data are organized in BIDS format and derived from a Zenodo deposit.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Caffeine",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D002110"
+    },
+    {
+      "term": "Executive Function",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D056344"
+    },
+    {
+      "term": "expectation"
+    },
+    {
+      "term": "Go/No-Go"
+    },
+    {
+      "term": "rapid visual information processing"
+    }
+  ],
+  "source_hash": "6e44a36350690eecf67423623229f41184f01495a550c7f2af3529fb9545f786"
+}
