@@ -1,2 +1,5 @@
-1.0.0 2026-12-17
+1.0.1	2026-12-20
+  - Expanded README: participant, session, recording, channel and sampling-rate counts; event storage; full directory layout.
+  - Added LICENSE (CC-BY-4.0) at the dataset root.
+1.0.0	2026-12-17
   - Initial BIDS packaging and metadata completion from Zenodo 10.5281/zenodo.4500849.

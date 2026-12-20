@@ -1,15 +1,71 @@
 # Neural correlates of expectations-induced effects of caffeine intake on executive functions
 
 ## Overview
-This BIDS dataset contains EEG recordings from 48 participants (288 recordings, 117.05 hours total) performing Go/No-Go (`GNG`) and Rapid Visual Information Processing (`RVIP`) tasks across 3 sessions.
+This BIDS dataset contains EEG recordings from 48 participants performing Go/No-Go (`GNG`) and Rapid Visual Information Processing (`RVIP`) tasks across 3 sessions.
+
+- **Participants**: 48 (`sub-001` to `sub-048`), listed in `participants.tsv`
+- **Sessions**: 144 in total, 3 per participant (`ses-01`, `ses-02`, `ses-03`). Sessions `ses-01` and `ses-02` exist for all 48 participants; `ses-03` exists for all 48 participants.
+- **Recordings**: 288 EEGLAB `.set` files, one `GNG` and one `RVIP` recording per session (144 sessions x 2 tasks)
+- **Recording length**: 117.05 hours in total (per-recording `RecordingDuration` in each `*_eeg.json`)
+- **Channels**: 63 EEG channels per recording (`EEGChannelCount` 63; 64 rows in each `*_channels.tsv` including the header)
+- **Sampling rate**: 1024 Hz (`SamplingFrequency` 1024.0 in every `*_eeg.json`)
+- **Events**: no separate `*_events.tsv` files are shipped. Event markers are not exported as TSV; they are carried inside each recording's EEGLAB `.set` file.
+
+Sidecars declare `RecordingType` continuous, `EEGReference` unknown and `SoftwareFilters` n/a.
 
 ## Source & License
-- **Source**: Zenodo record [10.5281/zenodo.4500849](https://zenodo.org/records/4500849) (concept DOI `10.5281/zenodo.4500848`)
+- **Source**: Zenodo record [10.5281/zenodo.4500849](https://zenodo.org/records/4500849)
+- **Source version**: 1
 - **Authors**: Corentin Aurèle Wicht, Michael De Pretto, Michael Mouthon, Lucas Spierer
-- **License**: CC-BY-4.0
+- **License**: CC-BY-4.0 (see `LICENSE`)
 
 ## Ethics
 Approved by the Commission cantonale d'éthique de la recherche sur l'être humain (CER-VD), protocol #2019e02075.
 
+## Directory layout
+
+```
+.
+├── .bidsignore
+├── .gitignore
+├── .github/workflows/
+│   ├── bids-validation.yml
+│   ├── pr-merge.yml
+│   └── version-check.yml
+├── .nemar/
+│   └── metadata.json
+├── CHANGES
+├── LICENSE
+├── README
+├── dataset_description.json
+├── participants.json
+├── participants.tsv
+├── code/
+│   └── Randomization/
+│       └── RandomParameters_08-06-21_1352.mat
+├── derivatives/
+│   └── neuralreport/
+│       ├── README.md
+│       ├── dataset_description.json
+│       ├── report.html
+│       └── summary.json
+└── sub-001/ ... sub-048/
+    └── ses-01/ ses-02/ ses-03/     (ses-03 is present for all 48 participants)
+        └── eeg/
+            ├── sub-XXX_ses-YY_task-GNG_channels.tsv
+            ├── sub-XXX_ses-YY_task-GNG_eeg.json
+            ├── sub-XXX_ses-YY_task-GNG_eeg.set
+            ├── sub-XXX_ses-YY_task-RVIP_channels.tsv
+            ├── sub-XXX_ses-YY_task-RVIP_eeg.json
+            └── sub-XXX_ses-YY_task-RVIP_eeg.set
+```
+
+- `code/Randomization/` holds one upstream MATLAB file (`.mat`), kept as deposited. It is not BIDS EEG data.
+- `derivatives/neuralreport/` holds an automated signal-quality and feasibility report (QC status PASSED). It is not a preprocessed copy of the EEG data.
+- Each of `ses-01`, `ses-02` and `ses-03` exists for all 48 participants, with one `GNG` and one `RVIP` recording each.
+
 ## Notes
 - `LaboratoryLog.xlsx` from the upstream archive was excluded from the BIDS root directory.
+
+## Changes
+See `CHANGES`.
