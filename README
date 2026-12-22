@@ -14,7 +14,7 @@ This BIDS dataset contains EEG recordings from 48 participants performing Go/No-
 Sidecars declare `RecordingType` continuous, `EEGReference` unknown and `SoftwareFilters` n/a.
 
 ## Source & License
-- **Source**: Zenodo record [10.5281/zenodo.4500849](https://zenodo.org/records/4500849) (version 1) and OSF companion project (`https://osf.io/sudnm/`)
+- **Source**: Zenodo record [10.5281/zenodo.4500849](https://zenodo.org/records/4500849) (version 1; companion OSF record `sudnm`)
 - **Associated Publication**: Wicht, C. A., De Pretto, M., Mouthon, M., & Spierer, L. (2022). Neural correlates of expectations-induced effects of caffeine intake on executive functions. *Cortex*, 150, 61–84 (`https://doi.org/10.1016/j.cortex.2022.02.004`).
 - **Authors**: Corentin Aurèle Wicht, Michael De Pretto, Michael Mouthon, Lucas Spierer
 - **License**: `CC-BY-NC-4.0` (see `LICENSE`). Note: Zenodo record API metadata lists `CC-BY-4.0`, whereas the upstream bundled `LICENSE.md` (`267` bytes) and upstream `dataset_description.json` (`"CC BY-NC 4.0"`) restrict reuse to `CC-BY-NC-4.0` (Creative Commons Attribution-NonCommercial 4.0 International); this deposit aligns to the more restrictive `CC-BY-NC-4.0` license.
