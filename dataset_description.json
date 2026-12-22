@@ -22,7 +22,8 @@
   "Version": "1.0.2",
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.cortex.2022.02.004",
-    "https://doi.org/10.5281/zenodo.4500849"
+    "https://doi.org/10.5281/zenodo.4500849",
+    "https://osf.io/sudnm/"
   ],
   "HowToAcknowledge": "Please cite Wicht CA, De Pretto M, Mouthon M, Spierer L (2022) Neural correlates of expectations-induced effects of caffeine intake on executive functions, Cortex 150:61-84 (https://doi.org/10.1016/j.cortex.2022.02.004) and the Zenodo data release (https://doi.org/10.5281/zenodo.4500849)."
 }

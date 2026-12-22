@@ -1,3 +1,8 @@
+1.0.2	2026-12-22
+  - Aligned License and official LICENSE file to CC-BY-NC-4.0 matching upstream bundled LICENSE.md and dataset_description.json (noting Zenodo API CC-BY-4.0 vs bundled CC-BY-NC-4.0).
+  - Added Cortex (2022) publication DOI (10.1016/j.cortex.2022.02.004), OSF companion link (https://osf.io/sudnm/), full HowToAcknowledge, and full CER-VD protocol 2019-02075 and written-consent EthicsApprovals.
+  - Updated derivatives/neuralreport/summary.json dataset_id to nm002129 and removed scheduler metadata.
+
 1.0.1	2026-12-20
   - Expanded README: participant, session, recording, channel and sampling-rate counts; event storage; full directory layout.
   - Added LICENSE (CC-BY-4.0) at the dataset root.
