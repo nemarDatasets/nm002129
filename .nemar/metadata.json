@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural correlates of expectations-induced effects of caffeine intake on executive functions",
-  "description": "This dataset contains EEG recordings from 48 participants who performed Go/No-Go and Rapid Visual Information Processing tasks across three sessions. It was collected to investigate the neural correlates of expectation-induced effects of caffeine intake on executive functions. Recordings are 63-channel EEG sampled at 1024 Hz and stored in EEGLAB format within a BIDS structure.",
-  "methods_description": "63-channel continuous EEG was recorded at 1024 Hz while participants performed Go/No-Go (GNG) and Rapid Visual Information Processing (RVIP) tasks in each of three sessions. Event markers are embedded in the EEGLAB .set files.",
+  "description": "This dataset contains 63-channel EEG recordings from 48 participants performing a Go/No-Go task and a Rapid Visual Information Processing task across three sessions. It was collected to investigate the neural correlates of expectation-induced effects of caffeine intake on executive functions. Recordings were sampled at 1024 Hz and stored in EEGLAB format.",
+  "methods_description": "Continuous EEG was recorded at 1024 Hz with 63 channels while participants performed Go/No-Go (GNG) and Rapid Visual Information Processing (RVIP) tasks in each of three sessions. Event markers are embedded in the EEGLAB .set files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -50,9 +50,7 @@
       "value_uri": "http://id.nlm.nih.gov/mesh/D002110"
     },
     {
-      "term": "Executive Function",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D056344"
+      "term": "executive functions"
     },
     {
       "term": "expectation"
@@ -103,5 +101,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "5655b1464e8ac456fc90a51768cf9ed90bfec8a9326d289ff231d5302712f789"
+  "source_hash": "0118f92a846b97b98b145e57e413f762a9244e46eb0e3888aa770c9785c3cbc2"
 }
