@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Neural correlates of expectations-induced effects of caffeine intake on executive functions",
-  "description": "This dataset contains 64-channel EEG recordings from 48 participants who performed Go/No-Go and Rapid Visual Information Processing tasks across three sessions. It was collected to investigate the neural correlates of expectation-induced effects of caffeine intake on executive functions. The data are organized in BIDS format with EEGLAB .set files recorded at 1024 Hz.",
-  "methods_description": "EEG was recorded continuously at 1024 Hz with 63 EEG channels per recording. Each of 48 participants completed three sessions, with one Go/No-Go and one Rapid Visual Information Processing recording per session. The protocol was approved by the local ethics committee (CER-VD, 2019-02075).",
+  "description": "This dataset contains EEG recordings from 48 participants who performed Go/No-Go and Rapid Visual Information Processing tasks across three sessions. It was collected to investigate the neural correlates of expectation-induced effects of caffeine intake on executive functions. Recordings are 63-channel EEG sampled at 1024 Hz and stored in EEGLAB format within a BIDS structure.",
+  "methods_description": "63-channel continuous EEG was recorded at 1024 Hz while participants performed Go/No-Go (GNG) and Rapid Visual Information Processing (RVIP) tasks in each of three sessions. Event markers are embedded in the EEGLAB .set files.",
   "license": "CC-BY-NC-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -61,7 +61,7 @@
       "term": "Go/No-Go"
     },
     {
-      "term": "Rapid Visual Information Processing"
+      "term": "rapid visual information processing"
     }
   ],
   "related_identifiers": [
@@ -103,5 +103,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "217e12744f0717cae82a1321b7ef3b20b8e1f5f8d4197460cdf784f529158fd7"
+  "source_hash": "5655b1464e8ac456fc90a51768cf9ed90bfec8a9326d289ff231d5302712f789"
 }
