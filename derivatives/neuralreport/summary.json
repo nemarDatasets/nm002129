@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
   "generated_at": "2026-12-17T07:26:11+00:00",
-  "dataset_id": "zenodo_4500848",
+  "dataset_id": "nm002129",
   "dataset_title": "Neural correlates of expectations-induced effects of caffeine intake on executive functions",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
@@ -212,7 +212,7 @@
       "primary_kind": null,
       "spatial": null,
       "tier": "light",
-      "tier_description": "3 participants, SLURM, fast iteration",
+      "tier_description": "3 participants, fast iteration",
       "tier_query": "subject_index < 3",
       "projection": null,
       "task_name": null

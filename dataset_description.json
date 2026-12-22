@@ -2,9 +2,9 @@
   "Name": "Neural correlates of expectations-induced effects of caffeine intake on executive functions",
   "BIDSVersion": "1.8.0",
   "DatasetType": "raw",
-  "License": "CC-BY-4.0",
+  "License": "CC-BY-NC-4.0",
   "Authors": [
-    "Wicht, Corentin Aur\u00e8le",
+    "Wicht, Corentin Aurèle",
     "De Pretto, Michael",
     "Mouthon, Michael",
     "Spierer, Lucas"
@@ -17,7 +17,12 @@
     }
   ],
   "EthicsApprovals": [
-    "Commission cantonale d'\u00e9thique de la recherche sur l'\u00eatre humain (CER-VD), protocol #2019e02075"
+    "The local ethics committee (Commission cantonale d’éthique de la recherche sur l’être humain, CER-VD) approved the protocol (number 2019-02075). All recruited participants provided a first written informed consent prior to inclusion, while participants included in the final sample provided a second informed consent at the end of the last session. (Zenodo 10.5281/zenodo.4500849 README.txt; Wicht et al., 2022, Cortex 150:61-84, doi:10.1016/j.cortex.2022.02.004)"
   ],
-  "Version": "1.0.1"
+  "Version": "1.0.2",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.cortex.2022.02.004",
+    "https://doi.org/10.5281/zenodo.4500849"
+  ],
+  "HowToAcknowledge": "Please cite Wicht CA, De Pretto M, Mouthon M, Spierer L (2022) Neural correlates of expectations-induced effects of caffeine intake on executive functions, Cortex 150:61-84 (https://doi.org/10.1016/j.cortex.2022.02.004) and the Zenodo data release (https://doi.org/10.5281/zenodo.4500849)."
 }
