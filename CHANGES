@@ -1,3 +1,9 @@
+1.0.4	2026-12-24
+  - sub-*_sessions.tsv (new, described in sessions.json): session condition (intake, told) from the upstream randomization table and the session's row of the upstream LaboratoryLog.xlsx (receipt in code/receipts).
+  - participants.tsv: upstream_id column (upstream participant code), described in participants.json.
+  - README: new section "Session conditions and laboratory log".
+  - Version in dataset_description.json set to 1.0.4 (was 1.0.3).
+
 1.0.3	2026-12-22
   - Scoped ReferencesAndLinks and README source URLs to Zenodo 10.5281/zenodo.4500849 and Cortex 10.1016/j.cortex.2022.02.004 (referencing companion OSF record sudnm in plain text).
 
