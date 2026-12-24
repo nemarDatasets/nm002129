@@ -19,7 +19,7 @@
   "EthicsApprovals": [
     "The local ethics committee (Commission cantonale d’éthique de la recherche sur l’être humain, CER-VD) approved the protocol (number 2019-02075). All recruited participants provided a first written informed consent prior to inclusion, while participants included in the final sample provided a second informed consent at the end of the last session. (Zenodo 10.5281/zenodo.4500849 README.txt; Wicht et al., 2022, Cortex 150:61-84, doi:10.1016/j.cortex.2022.02.004)"
   ],
-  "Version": "1.0.3",
+  "Version": "1.0.4",
   "ReferencesAndLinks": [
     "https://doi.org/10.1016/j.cortex.2022.02.004",
     "https://doi.org/10.5281/zenodo.4500849"

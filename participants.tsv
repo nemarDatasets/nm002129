@@ -1,49 +1,49 @@
-participant_id
-sub-001
-sub-002
-sub-003
-sub-004
-sub-005
-sub-006
-sub-007
-sub-008
-sub-009
-sub-010
-sub-011
-sub-012
-sub-013
-sub-014
-sub-015
-sub-016
-sub-017
-sub-018
-sub-019
-sub-020
-sub-021
-sub-022
-sub-023
-sub-024
-sub-025
-sub-026
-sub-027
-sub-028
-sub-029
-sub-030
-sub-031
-sub-032
-sub-033
-sub-034
-sub-035
-sub-036
-sub-037
-sub-038
-sub-039
-sub-040
-sub-041
-sub-042
-sub-043
-sub-044
-sub-045
-sub-046
-sub-047
-sub-048
+participant_id	upstream_id
+sub-001	P1
+sub-002	P10
+sub-003	P11
+sub-004	P12
+sub-005	P13
+sub-006	P14
+sub-007	P15
+sub-008	P16
+sub-009	P17
+sub-010	P18
+sub-011	P19
+sub-012	P2
+sub-013	P20
+sub-014	P21
+sub-015	P2100
+sub-016	P22
+sub-017	P23
+sub-018	P24
+sub-019	P25
+sub-020	P2500
+sub-021	P26
+sub-022	P27
+sub-023	P28
+sub-024	P29
+sub-025	P3
+sub-026	P30
+sub-027	P3000
+sub-028	P31
+sub-029	P3100
+sub-030	P32
+sub-031	P3200
+sub-032	P33
+sub-033	P34
+sub-034	P35
+sub-035	P36
+sub-036	P37
+sub-037	P38
+sub-038	P39
+sub-039	P4
+sub-040	P40
+sub-041	P41
+sub-042	P5
+sub-043	P500
+sub-044	P6
+sub-045	P7
+sub-046	P8
+sub-047	P9
+sub-048	P900

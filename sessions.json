@@ -1,0 +1,43 @@
+{
+  "session_id": {
+    "Description": "Session label; ses-0N is the upstream session SN"
+  },
+  "condition": {
+    "Description": "CONDITIONS of the upstream randomization table code/Randomization/RandomOrder_08-06-21_1352_MM_All.xlsx (code.zip of doi:10.5281/zenodo.4500849), row <upstream_id>_S<session>",
+    "Levels": {
+      "Cond_1": "Give-DECA/told DECA",
+      "Cond_2": "Give-CAF/told-DECA",
+      "Cond_3": "Give-DECA/told-CAF"
+    }
+  },
+  "intake": {
+    "Description": "Coffee given in the session, from the Correspondance column of the same table",
+    "Levels": {
+      "caffeinated": "Give-CAF",
+      "decaffeinated": "Give-DECA"
+    }
+  },
+  "told": {
+    "Description": "What the participant was told the coffee was, from the Correspondance column of the same table",
+    "Levels": {
+      "caffeinated": "told CAF",
+      "decaffeinated": "told DECA"
+    }
+  },
+  "session_length": {
+    "Description": "Session length (hours) column of the upstream LaboratoryLog.xlsx (doi:10.5281/zenodo.4500849), row <upstream_id> S<session>",
+    "Units": "h"
+  },
+  "cap_size": {
+    "Description": "CapSize column of the upstream LaboratoryLog.xlsx (doi:10.5281/zenodo.4500849), row <upstream_id> S<session>, as written"
+  },
+  "interpolated_channels": {
+    "Description": "Interpolated channels column of the upstream LaboratoryLog.xlsx (doi:10.5281/zenodo.4500849), row <upstream_id> S<session>, as written"
+  },
+  "inclusion_in_analysis": {
+    "Description": "Inclusion in analysis column of the upstream LaboratoryLog.xlsx (doi:10.5281/zenodo.4500849), row <upstream_id> S<session>, as written. The log fills it on one session row per participant (YES or REJECTED); it is empty on every row of P22 and P38"
+  },
+  "observations": {
+    "Description": "Observations column of the upstream LaboratoryLog.xlsx (doi:10.5281/zenodo.4500849), row <upstream_id> S<session>, as written"
+  }
+}

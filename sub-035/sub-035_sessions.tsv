@@ -1,0 +1,4 @@
+session_id	condition	intake	told	session_length	cap_size	interpolated_channels	inclusion_in_analysis	observations
+ses-01	Cond_2	caffeinated	decaffeinated	2.5	L	n/a	n/a	He/she correctly unblinded the 3 conditions and also had doubts regarding caffeine concentration (he/she investigated it my himself/herself)
+ses-02	Cond_1	decaffeinated	decaffeinated	2.5	L	B25	n/a	n/a
+ses-03	Cond_3	decaffeinated	caffeinated	2.5	L	B25	YES	n/a

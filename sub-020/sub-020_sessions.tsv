@@ -1,0 +1,4 @@
+session_id	condition	intake	told	session_length	cap_size	interpolated_channels	inclusion_in_analysis	observations
+ses-01	Cond_3	decaffeinated	caffeinated	2.5	L	n/a	REJECTED	Number of blocs rejected for Cond1 & Cond2 > 100% and Cond 3 is > 80% due to high MISS levels
+ses-02	Cond_1	decaffeinated	decaffeinated	2	L	B31	n/a	n/a
+ses-03	Cond_2	caffeinated	decaffeinated	2.5	L	n/a	n/a	n/a

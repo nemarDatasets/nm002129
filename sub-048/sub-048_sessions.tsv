@@ -1,0 +1,4 @@
+session_id	condition	intake	told	session_length	cap_size	interpolated_channels	inclusion_in_analysis	observations
+ses-01	Cond_2	caffeinated	decaffeinated	2.75	ML	A15;B20	REJECTED	Missing EEG file for GNG during session 2
+ses-02	Cond_1	decaffeinated	decaffeinated	2.75	ML	A15;B20	n/a	n/a
+ses-03	Cond_3	decaffeinated	caffeinated	2.5	ML	A1;A2;B2;B3;B4;B9	n/a	n/a
