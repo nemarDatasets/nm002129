@@ -1,0 +1,4 @@
+session_id	condition	intake	told	session_length	cap_size	interpolated_channels	inclusion_in_analysis	observations
+ses-01	Cond_2	caffeinated	decaffeinated	3	ML	A15;B20;B25	YES	n/a
+ses-02	Cond_1	decaffeinated	decaffeinated	2.5	ML	B20	n/a	n/a
+ses-03	Cond_3	decaffeinated	caffeinated	2.5	ML	B20	n/a	n/a

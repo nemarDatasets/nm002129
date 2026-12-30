@@ -1,5 +1,8 @@
 {
   "participant_id": {
     "Description": "Unique participant identifier"
+  },
+  "upstream_id": {
+    "Description": "Participant code in the Zenodo release (doi:10.5281/zenodo.4500849), from the original file name each .set stores in its EEGLAB comments field (<code>_S<session>_<task>.bdf)"
   }
 }

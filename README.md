@@ -69,5 +69,12 @@ The local ethics committee (Commission cantonale d'éthique de la recherche sur 
 ## Notes
 - `LaboratoryLog.xlsx` from the upstream archive was excluded from the BIDS root directory.
 
+## Session conditions and laboratory log (added in 1.0.4)
+
+- `sub-<label>/sub-<label>_sessions.tsv` (columns described in `sessions.json`) gives the condition of each session, from the upstream randomization table `code/Randomization/RandomOrder_08-06-21_1352_MM_All.xlsx` (in `code.zip` of the Zenodo record): `intake` (caffeinated or decaffeinated coffee) and `told` (what the participant was told). The condition labels of the authors' analysis table `CAFEEG_GNG_N2_Full_08-11-2021_11-26.xlsx` agree for all 144 sessions.
+- The same files carry the session's row of the upstream `LaboratoryLog.xlsx`: session length, cap size, interpolated channels, inclusion in analysis and observations. Its Date and TOTAL Time columns are not transcribed, nor are the rows of the four participants who dropped out and of P7's pre-COVID session S0, which have no recording here.
+- `participants.tsv` `upstream_id` is the upstream participant code. Each `.set` stores its original file name (`<code>_S<session>_<task>.bdf`) in its EEGLAB `comments` field, which gives the code and session of all 288 recordings.
+- Receipt: `code/receipts/2026-12-24_session-conditions.md`.
+
 ## Changes
 See `CHANGES`.
